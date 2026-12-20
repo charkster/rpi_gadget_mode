@@ -36,6 +36,8 @@ I used this [forum_post](https://forums.raspberrypi.com/viewtopic.php?t=306121&s
 
 The Windows driver mod-duo-rndis.zip (INF and CAT files) were found on Github here: https://github.com/dukelec/mbrush/tree/master/doc/win_driver
 
+If you are using Trixie, installing the mod-duo-rndis driver manually can have difficulty. I needed to install the [official raspberry pi gadget driver exe](https://github.com/raspberrypi/rpi-usb-gadget/releases)
+
 # Additional Steps for XRDP using pi user
 ```
 sudo apt-get install xrdp
